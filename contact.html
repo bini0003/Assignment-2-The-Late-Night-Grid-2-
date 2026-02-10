@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Late Night Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">THE LATE NIGHT GRID</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html" style="color:#ff5f00;">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Ping Us</h1>
+            <p>Reserve a table or report a caffeine bug.</p>
+        </section>
+
+        <!-- FORM SECTION -->
+        <section class="form-box">
+            <form action="#" method="POST">
+                <!-- Input 1: Text -->
+                <label for="username">Student Name:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your name" required>
+
+                <!-- Input 2: Email -->
+                <label for="email">Student Email:</label>
+                <input type="email" id="email" name="email" placeholder="student@uni.edu" required>
+
+                <!-- Input 3: Select Dropdown -->
+                <label for="purpose">Purpose of Request:</label>
+                <select id="purpose" name="purpose">
+                    <option value="table">Reserve Table</option>
+                    <option value="feedback">General Feedback</option>
+                    <option value="lost">Lost Item</option>
+                    <option value="job">Apply for Job</option>
+                </select>
+
+                <!-- Input 4: Textarea -->
+                <label for="msg">Message Data:</label>
+                <textarea id="msg" name="msg" rows="5" placeholder="Type your message here..."></textarea>
+
+                <button type="submit">TRANSMIT DATA</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Late Night Grid. 100% Caffeine. 0% Sleep.</p>
+    </footer>
+
+</body>
+</html>

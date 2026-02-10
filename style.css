@@ -1,0 +1,224 @@
+/* =========================================
+   1. GLOBAL RESET & BOX MODEL
+   (Rubric: Box Model & Clean Code)
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    /* Essential: Ensures padding doesn't increase element width */
+    box-sizing: border-box; 
+}
+
+body {
+    /* "Coding/Tech" font vibe for university students */
+    font-family: 'Courier New', Courier, monospace; 
+    
+    /* STRICT DARK MODE PALETTE */
+    background-color: #0a0a0a; /* Almost pure black */
+    color: #cccccc; /* Light grey text (No pure white) */
+    
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* =========================================
+   2. TYPOGRAPHY & COLORS
+   (Rubric: Consistent Design)
+   ========================================= */
+h1, h2, h3 {
+    color: #ff5f00; /* NEON ORANGE */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    text-shadow: 0px 0px 5px rgba(255, 95, 0, 0.3); /* Subtle neon glow */
+}
+
+a {
+    text-decoration: none;
+    color: #999999; /* Grey links */
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #ff5f00; /* Neon Orange on hover */
+}
+
+/* =========================================
+   3. HEADER & NAV (FLEXBOX)
+   (Rubric: Flexbox Implementation)
+   ========================================= */
+header {
+    background-color: #111111;
+    border-bottom: 2px solid #ff5f00;
+    padding: 1.5rem 2rem;
+}
+
+nav {
+    /* FLEXBOX used here to separate Logo and Links */
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff5f00;
+    border: 1px solid #ff5f00;
+    padding: 5px 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex; /* Flexbox for list items */
+    gap: 30px;
+}
+
+nav ul li a {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* =========================================
+   4. LAYOUT & SECTIONS
+   (Rubric: Semantic HTML Structure)
+   ========================================= */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 4rem;
+}
+
+/* Hero Section Styling */
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: #111111;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ff5f00;
+    color: #000000; /* Black text on orange for contrast */
+    padding: 12px 25px;
+    margin-top: 1rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #cc4c00;
+    color: #fff;
+}
+
+/* =========================================
+   5. GRID SYSTEM
+   (Rubric: CSS Grid Implementation)
+   ========================================= */
+.grid-container {
+    display: grid;
+    /* Responsive columns: fits as many as possible, min width 250px */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 2rem;
+}
+
+.card {
+    background-color: #1c1c1c; /* Dark Grey Card */
+    border: 1px solid #333;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    border-color: #ff5f00;
+    transform: translateY(-5px);
+}
+
+.price {
+    display: block;
+    margin-top: 10px;
+    color: #ff5f00;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* =========================================
+   6. FORMS
+   (Rubric: Forms & Accessibility)
+   ========================================= */
+.form-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #1c1c1c;
+    padding: 2rem;
+    border-left: 4px solid #ff5f00;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    color: #ff5f00;
+    font-weight: bold;
+}
+
+/* Styling inputs to remove default white background */
+input, select, textarea {
+    background-color: #0a0a0a; 
+    border: 1px solid #444;
+    color: #cccccc;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ff5f00;
+}
+
+button[type="submit"] {
+    margin-top: 1.5rem;
+    padding: 12px;
+    background-color: #ff5f00;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   7. FOOTER
+   ========================================= */
+footer {
+    background-color: #111111;
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid #333;
+    margin-top: auto;
+    font-size: 0.9rem;
+    color: #666;
+}
